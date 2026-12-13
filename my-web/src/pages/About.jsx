@@ -294,6 +294,16 @@ const About = () => {
             <Wrapper>
                 <OneColumn>
                     <Text>
+                        <Accent> SIGGRAPH Asia 2026 XR Jury's Choice Award </Accent> <br/>
+                        &ndash;
+                        <Accent> Murmuration: Chromatic Chorus </Accent> <br/>
+                        <Anchor href="https://asia.siggraph.org/2026/for-the-press/press-releases/sa26-pr3/" target="blank">
+                            https://asia.siggraph.org/2026/for-the-press/press-releases/sa26-pr3/
+                        </Anchor>
+                    </Text>
+                </OneColumn>
+                <OneColumn>
+                    <Text>
                         <Accent> "Red Dot: Best of the Best" &ndash; Red Dot Award: Design Concept 2023 </Accent> <br/>
                         &ndash;
                         <Accent> Time to Snow </Accent> <br/>
@@ -328,7 +338,23 @@ const About = () => {
                         <i> Kuala Lumpur Convention Centre, Kuala Lumpur, Malaysia </i> <br/>
                         &ndash; <Accent> Murmuration: Chromatic Chorus </Accent>
                     </Text>
-                    <Period> (Upcoming) Dec. 2 – 4, 2026 </Period>
+                    <Period> Dec. 2 – 4, 2026 </Period>
+                </TwoColumn>
+                <TwoColumn>
+                    <Text>
+                        <Accent> 2026 Art×Tech Creative Laboratory Showcase: Surface of Contact </Accent> <br/>
+                        <i> Seongnam Arts Center, Seongnam, Republic of Korea </i> <br/>
+                        &ndash; <Accent> Murmuration: Chromatic Chorus </Accent>
+                    </Text>
+                    <Period> Nov. 16 – 30, 2026 </Period>
+                </TwoColumn>
+                <TwoColumn>
+                    <Text>
+                        <Accent> Seongnam Tech Art Festival 2026 — Art×Tech Creative Laboratory Booth </Accent> <br/>
+                        <i> Pangyo Station Plaza, Seongnam, Republic of Korea </i> <br/>
+                        &ndash; <Accent> Murmuration: Chromatic Chorus (Prototype Demo) </Accent>
+                    </Text>
+                    <Period> Oct. 23 – 24, 2026 </Period>
                 </TwoColumn>
                 <TwoColumn>
                     <Text>
